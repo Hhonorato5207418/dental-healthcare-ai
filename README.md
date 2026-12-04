@@ -1,48 +1,49 @@
 
 # Dental Healthcare AI
 
-## About the Project
+## Overview
 
-Dental Healthcare AI is an early-stage open-source
-project focused on improving dental healthcare
-management through technology, data analytics,
-and artificial intelligence.
+An open-source project focused on dental healthcare
+management, artificial intelligence, and data analytics.
 
-## Objectives
+## Mission
 
-- Optimize dental clinic workflows.
-- Improve healthcare operational efficiency.
-- Develop financial management tools.
-- Monitor clinical performance indicators.
-- Improve dental inventory management.
-- Explore responsible AI applications in dentistry.
+To develop accessible digital tools that improve
+dental clinic management and operational efficiency.
 
-## Planned Technologies
+## Planned Features
+
+- Clinical management dashboard
+- Financial management
+- Dental inventory control
+- Patient workflow optimization
+- Performance indicators
+- AI-assisted data analytics
+
+## Technologies
 
 - Python
 - Streamlit
 - Pandas
 - SQLite
-- Artificial Intelligence
 
-## Project Roadmap
+## Development Roadmap
 
-- [x] Create the public repository
-- [ ] Develop the initial dashboard
-- [ ] Implement financial management tools
-- [ ] Implement inventory management
-- [ ] Develop AI-assisted analytics
-- [ ] Publish the first functional release
+- [x] Create public repository
+- [ ] Develop initial dashboard
+- [ ] Implement financial module
+- [ ] Implement inventory module
+- [ ] Integrate artificial intelligence
+- [ ] Publish first functional release
 
 ## Privacy and Ethics
 
-The project will use synthetic data during
-development and will prioritize patient privacy,
-data protection, and responsible AI practices.
+Development will use synthetic data and prioritize
+patient privacy and responsible AI practices.
 
 ## Project Status
 
-Early-stage development.
+Early-stage development. No production release yet.
 
 ## License
 

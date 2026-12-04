@@ -48,3 +48,14 @@ Early-stage development. No production release yet.
 ## License
 
 MIT License.
+## Live Demo
+
+Access the interactive prototype:
+
+[Dental Healthcare AI](https://dental-healthcare-ai.streamlit.app/)
+
+Version: 0.1.0
+
+The application demonstrates dental clinic management
+and operational analytics using synthetic data.
+
